@@ -7,7 +7,7 @@
 <br/>
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=667EEA&center=true&vCenter=true&width=650&lines=.NET+Full+Stack+Developer;C%23+%7C+ASP.NET+Core+%7C+Angular;Building+Clean+%26+Scalable+Applications;Learning+%7C+Building+%7C+Improving" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=667EEA&center=true&vCenter=true&width=650&lines=.NET+Full+Stack+Developer;Learning+%7C+Building+%7C+Improving" />
 </a>
 
 
@@ -72,19 +72,19 @@ I'm constantly learning new technologies and improving my ability to turn comple
 <img src="https://img.shields.io/badge/ENTITY%20FRAMEWORK%20CORE-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
 <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
 
-<br/><br/>
+<br/>
 
 ### 🎨 Frontend
 
 <img src="https://skillicons.dev/icons?i=angular,typescript,html,css,bootstrap" />
 
-<br/><br/>
+<br/>
 
 ### 🗄️ Database & Caching
 
 <img src="https://skillicons.dev/icons?i=mssql,redis" />
 
-<br/><br/>
+<br/>
 
 ### 🛠️ DevOps & Cloud
 
