@@ -20,7 +20,7 @@
 
 <!-- ======================= ABOUT ======================= -->
 
-<h2 align="center">✨ ABOUT ME</h2>
+<h1 align="center">✨ ABOUT ME</h1>
 
 <div align="center">
 
@@ -58,11 +58,11 @@ I'm constantly learning new technologies and improving my ability to turn comple
 
 <!-- ======================= STACK ======================= -->
 
-<h2 align="center">⚡ TECHNOLOGIES & TOOLS</h2>
+<h1 align="center">⚡ TECHNOLOGIES & TOOLS</h1>
 
-<div align="center">
+<div >
 
-### 🔥 Backend
+###  Backend
 
 <img src="https://skillicons.dev/icons?i=cs,dotnet" />
 
@@ -74,19 +74,19 @@ I'm constantly learning new technologies and improving my ability to turn comple
 
 <br/>
 
-### 🎨 Frontend
+###  Frontend
 
 <img src="https://skillicons.dev/icons?i=angular,typescript,html,css,bootstrap" />
 
 <br/>
 
-### 🗄️ Database & Caching
+###  Database & Caching
 
 <img src="https://skillicons.dev/icons?i=mssql,redis" />
 
 <br/>
 
-### 🛠️ DevOps & Cloud
+###  DevOps & Cloud
 
 <img src="https://skillicons.dev/icons?i=git,github" />
 
@@ -96,7 +96,7 @@ I'm constantly learning new technologies and improving my ability to turn comple
 
 <!-- ======================= CURRENTLY LEARNING ======================= -->
 
-<h2 align="center">🚀 CURRENTLY EXPLORING</h2>
+<h1 align="center">🚀 CURRENTLY EXPLORING</h1>
 
 
 <div align="center">
@@ -178,7 +178,7 @@ I'm constantly learning new technologies and improving my ability to turn comple
 
 <!-- ======================= CONNECT ======================= -->
 
-<h2 align="center">🌐 LET'S CONNECT</h2>
+<h1 align="center">🌐 LET'S CONNECT</h1>
 
 <div align="center">
 
