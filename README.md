@@ -7,7 +7,7 @@
 <br/>
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=667EEA&center=true&vCenter=true&width=650&lines=.NET+&+Angular+Developer;Learning+%7C+Building+%7C+Improving" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=667EEA&center=true&vCenter=true&width=650&lines=.NET+%26+Angular+Developer;Learning+%7C+Building+%7C+Improving" />
 </a>
 
 
